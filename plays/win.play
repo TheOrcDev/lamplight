@@ -1,0 +1,5600 @@
+# Written by orc play --auto
+seed 7
+level medium
+wait 31
+hold begin 1
+wait 40
+hold right+far 38
+hold far 5
+hold right+far 1
+hold far 3
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 17
+hold right+far 1
+hold far 40
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 11
+hold right+far 1
+hold far 6
+hold right+far 1
+hold far 5
+hold right+far 1
+hold far 4
+hold right+far 1
+hold far 3
+hold right+far 1
+hold far 3
+hold right+far 1
+hold far 3
+hold right+far 1
+hold far 3
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 3
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 2
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 70
+hold right+far 85
+hold far 7
+hold right+far 1
+hold far 3
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 2
+hold right+far 1
+hold far 12
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 5
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+hold left 1
+wait 1
+hold far 1
+wait 1
+hold left+far 1
+wait 2
+hold far 1
+hold left 1
+wait 1
+hold far 1
+hold left 1
+hold far 1
+wait 1
+hold left 1
+hold far 1
+wait 2
+hold left+far 1
+wait 3
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+hold right 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold left+far 6
+hold far 1
+hold left+far 1
+hold far 4
+hold left+far 1
+hold far 1
+hold left+far 1
+hold far 2
+hold left+far 1
+hold far 1
+hold left+far 1
+hold far 1
+wait 1
+hold left+far 1
+hold left 1
+wait 1
+hold far 1
+hold left 1
+hold left+far 1
+wait 1
+hold far 1
+hold left 1
+hold far 1
+hold left 2
+hold far 2
+hold left+far 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold left 1
+hold far 1
+wait 1
+hold far 2
+hold left+far 1
+hold far 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 2
+wait 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold far 1
+hold left 2
+wait 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+wait 1
+hold left 1
+wait 2
+hold left+far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+wait 1
+hold left+far 1
+hold left 1
+wait 2
+hold left 2
+hold far 1
+wait 1
+hold left+far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+wait 1
+hold left+far 1
+wait 1
+hold left 1
+wait 1
+hold left 2
+wait 1
+hold far 1
+hold left 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold far 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left 1
+hold left+far 1
+wait 1
+hold far 1
+wait 2
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 2
+hold far 1
+wait 1
+hold left+far 1
+hold left 1
+wait 1
+hold far 1
+hold left 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 2
+hold left+far 1
+hold left 1
+hold far 1
+hold left 1
+wait 1
+hold far 1
+hold left 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 2
+hold left+far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+wait 1
+hold left 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 2
+hold left+far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+wait 1
+hold left+far 1
+wait 1
+hold far 1
+hold left 1
+hold left+far 1
+wait 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+wait 1
+hold left+far 1
+wait 1
+hold far 1
+hold left 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 2
+wait 2
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 2
+wait 2
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 2
+wait 2
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 2
+wait 2
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+hold far 1
+hold left 1
+hold left+far 1
+wait 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold left+far 1
+wait 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+hold far 2
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold left+far 1
+hold far 1
+wait 1
+hold left+far 1
+hold left 1
+hold far 2
+hold left 1
+hold left+far 1
+wait 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold left 1
+hold far 2
+hold left 1
+hold left+far 1
+wait 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold left 1
+hold far 2
+hold left 1
+hold far 1
+hold left 1
+hold left+far 1
+hold far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 2
+wait 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold left 1
+hold far 2
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold left 1
+hold far 2
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold left 1
+hold far 2
+hold left 1
+hold far 1
+hold left 3
+hold far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+hold left 1
+hold far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold left+far 1
+hold far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold left+far 1
+wait 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold left+far 1
+hold far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold left 1
+hold far 2
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 2
+wait 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold left 1
+wait 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 2
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+hold left 1
+hold far 1
+wait 1
+hold left+far 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 42
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 12
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold left 1
+hold far 1
+wait 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+wait 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+wait 1
+hold left 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold left 1
+wait 1
+hold left 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+wait 5
+hold right+far 2
+hold far 1
+wait 3
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 2
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 2
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 3
+hold far 1
+hold right 1
+hold far 3
+hold right+far 1
+hold far 1
+hold right+far 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 2
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 2
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold left 5
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold far 2
+wait 1
+hold far 1
+wait 1
+hold far 1
+hold left 1
+hold far 1
+wait 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+wait 1
+hold far 1
+hold left 1
+hold far 1
+wait 1
+hold left+far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 4
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 2
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 2
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+wait 3
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 2
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 2
+hold right 1
+hold right+far 1
+wait 1
+hold far 3
+hold right+far 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 3
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 2
+wait 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold left+far 44
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 12
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold left+far 1
+wait 1
+hold far 1
+wait 1
+hold left 1
+hold far 1
+wait 1
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold left 1
+hold far 1
+wait 1
+hold left+far 1
+wait 1
+hold left 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold left 1
+wait 1
+hold left 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 2
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 2
+hold far 1
+hold right 1
+wait 5
+hold right+far 2
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 5
+hold right+far 3
+wait 4
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 3
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 2
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold far 4
+hold right 2
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold left 6
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 2
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+hold left 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold left+far 1
+wait 2
+hold left+far 1
+wait 1
+hold left+far 1
+wait 1
+hold far 1
+hold left 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 4
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 3
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 2
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 2
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 2
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 4
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 2
+wait 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold left+far 44
+hold far 6
+hold left+far 1
+hold far 3
+hold left+far 1
+hold far 1
+hold left+far 1
+hold far 2
+hold left+far 1
+hold far 1
+hold left+far 1
+hold far 2
+hold left+far 1
+hold far 21
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 2
+hold far 1
+hold right+far 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 2
+hold far 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+hold right 1
+wait 2
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 2
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold left 7
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 2
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold left+far 1
+hold left 1
+hold far 1
+wait 1
+hold far 3
+wait 1
+hold far 1
+wait 1
+hold left+far 1
+wait 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+hold far 1
+hold left 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 4
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 1
+hold far 1
+wait 2
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 2
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 2
+hold far 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 2
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 2
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 2
+hold right+far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 2
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 2
+hold far 1
+hold right 1
+hold far 1
+wait 3
+hold right 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 2
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 3
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 2
+hold right+far 1
+hold far 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 2
+hold right 1
+hold right+far 1
+hold far 3
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold right 1
+hold far 2
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 2
+wait 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 2
+wait 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+hold right 1
+wait 1
+hold right 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold far 1
+hold right 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+hold far 1
+hold right 1
+hold right+far 1
+wait 1
+hold far 1
+hold right+far 1
+wait 1
+hold right+far 1
+wait 1
+hold right+far 1
+expect state = won
+expect home = 8
+expect lost = 0
+expect sound.win = 1
+wait 6s

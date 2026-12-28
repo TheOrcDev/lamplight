@@ -1,0 +1,92 @@
+/// Lamplight. You are the keeper of a lighthouse: boats follow the light on the water, past the rocks, into the harbour.
+///
+/// The rules are in night.blood, the shapes in shapes.blood, what one sees in picture.blood, the words in words.blood.
+namespace game
+
+// The actions, in the order of `about`.
+const LEFT: u32 = 0
+const RIGHT: u32 = 1
+const FAR: u32 = 2
+const AGAIN: u32 = 3
+const BEGIN: u32 = 4
+
+pub struct Play {
+    seed: u64
+    /// How good the picture is, as `start` was told: a game that starts again keeps it.
+    detail: u32
+    night: Night
+    state: kit.State = .Menu
+    /// Steps since the page was opened, and those at which this night began and ended.
+    clock: u32 = 0
+    began: u32 = 0
+    ended: u32 = 0
+}
+
+impl kit.Game for Play {
+    fn about() -> kit.About {
+        kit.about("Lamplight")
+            .action("left", ["KeyA", "ArrowLeft"])
+            .action("right", ["KeyD", "ArrowRight"])
+            .action("far", ["Space"])
+            .action("again", ["KeyR"])
+            .action("begin", ["Enter"])
+            .sound("bell", kit.Tone { like: .Pass, pitch: 0.55, long: 2.2, body: 0.8, room: 0.8 })
+    }
+    fn meshes(_level: u32) -> Vec<kit.Mesh> { shapes() }
+    fn start(seed: u64, detail: u32) -> Self { Play { seed, detail, night: Night.new(seed) } }
+
+    fn step(mut g: Self, i: kit.Input, mut s: kit.Sound) {
+        g.clock += 1
+        s.hold(.Sea, kit.How { loud: 0.45 })
+        s.hold(.Wind, kit.How { loud: 0.12, pitch: 0.7 })
+        let fresh = i.now.held != 0 && i.before == 0
+        if i.pressed(AGAIN) || (g.state == .Menu && fresh) {
+            // another night each time, but the same ones in the same order
+            let seed = if g.state == .Menu { g.seed } else { g.seed + 1 }
+            g = Play { seed, detail: g.detail, night: Night.new(seed), state: .Playing, clock: g.clock, began: g.clock }
+            s.play(.Click, kit.How { loud: 0.5 })
+            return
+        }
+        if g.state != .Playing { return }
+        let (home, lost, sent) = (g.night.home, g.night.lost, g.night.sent)
+        g.night.step(i.axis(RIGHT, LEFT), i.holds(FAR))
+        if g.night.sent > sent { s.play(.Own(0), kit.How { loud: 0.35 }) }
+        if g.night.home > home { s.play(.Pass, kit.How { loud: 0.7, pitch: 1.0 + 0.125 * home.to_f32() }) }
+        if g.night.lost > lost { s.play(.Break, kit.How { loud: 0.9 }) }
+        if g.night.home >= NEED { g.state = .Won } else if g.night.lost >= TOO_MANY { g.state = .Lost }
+        if g.state != .Playing {
+            g.ended = g.clock
+            s.play(if g.state == .Won { .Win } else { .Lose }, kit.How { loud: 0.8 })
+        }
+    }
+
+    fn draw(g: Self, mut p: kit.Picture) {
+        scene(mut p, g)
+        words(mut p.words, g)
+    }
+    fn state(g: Self) -> kit.State { g.state }
+    fn numbers(g: Self, mut n: kit.Numbers) {
+        n.count("home", g.night.home.to_i64())
+        n.count("lost", g.night.lost.to_i64())
+        n.count("sent", g.night.sent.to_i64())
+        n.count("afloat", g.night.afloat().to_i64())
+        n.number("turn", g.night.turn)
+        n.number("reach", g.night.reach)
+        let at = kit.Vec3 {}
+        let led = false
+        for b in g.night.boats { if b.fate == .Sailing { at = b.at ; led = b.led } }
+        n.place("boat", at)
+        n.flag("led", led)
+    }
+    fn auto(g: Self) -> Option<kit.Moves> {
+        // one key opens the night
+        if g.state == .Menu { return .Some(kit.Moves { held: if g.clock > 30 { kit.holding([BEGIN]) } else { 0 } }) }
+        if g.state != .Playing { return .Some(kit.Moves {}) }
+        let (side, far) = keeper(g.night)
+        let held: Vec<u32> = []
+        if side > 0.0 { held.push(LEFT) }
+        if side < 0.0 { held.push(RIGHT) }
+        if far { held.push(FAR) }
+        .Some(kit.Moves { held: kit.holding(held) })
+    }
+}

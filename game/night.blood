@@ -1,0 +1,227 @@
+/// The rules of the night. A lamp throws a pool of light on the water; boats that see it sail towards it, all others go
+/// straight on, and straight on is a rock. Nothing here knows how it looks.
+namespace game
+
+/// So many boats have to come home, and so many may not break.
+const NEED: u32 = 8
+const TOO_MANY: u32 = 2
+/// How far from the tower the pool lies: with the wide beam, and with the narrow one.
+const NEAR_POOL: f32 = 20.0
+const FAR_POOL: f32 = 43.0
+/// From so far a boat sees the pool, metres.
+const SEES: f32 = 13.0
+/// Half a boat's width, for touching rocks.
+const HULL: f32 = 1.2
+/// The cliff that carries the tower.
+const CLIFF: f32 = 9.0
+/// Where the bay ends: a boat that gets there turns round by itself.
+const BAY: f32 = 57.0
+/// The mouth of the harbour, and how near counts.
+const HARBOUR: kit.Vec3 = kit.Vec3 { x: 40.0, y: 0.0, z: 8.0 }
+const MOUTH: f32 = 6.0
+/// Boats that come alone before two come at a time.
+const ALONE: u32 = 2
+/// How fast a boat sails that nobody leads, metres a second.
+const CALM: f32 = 2.4
+/// The next boat comes only when those out there have no more than this to the harbour. Without it two boats could be
+/// in need at once in places so far apart that no keeper saves both: a unit test found that.
+const NEARLY: f32 = 30.0
+
+@derive(Copy, Eq)
+pub enum Fate { Sailing, Home, Sunk }
+
+@derive(Copy)
+pub struct Boat {
+    at: kit.Vec3
+    way: f32
+    speed: f32 = 2.4
+    /// Before the last step, for pictures between two steps.
+    was: kit.Vec3
+    was_way: f32
+    led: bool = false
+    fate: Fate = .Sailing
+    /// The tick at which it came, and the one at which its fate was sealed.
+    born: u32
+    since: u32 = 0
+    kind: u32
+}
+
+pub struct Night {
+    seed: u64
+    ticks: u32 = 0
+    turn: f32 = 0.0
+    spin: f32 = 0.0
+    reach: f32 = 20.0
+    was_turn: f32 = 0.0
+    was_reach: f32 = 20.0
+    boats: Vec<Boat>
+    sent: u32 = 0
+    /// From which place the last boat came.
+    last: u32 = 99
+    /// No boat comes before this tick.
+    next: u32 = 40
+    home: u32 = 0
+    lost: u32 = 0
+}
+
+/// The rocks: where, and how wide they are at the water.
+fn rocks() -> Vec<(kit.Vec3, f32)> {
+    [
+        (kit.vec3(-32.0, 0.0, 6.0), 3.4), (kit.vec3(-20.0, 0.0, -21.0), 3.2), (kit.vec3(-38.0, 0.0, -25.0), 2.6), (kit.vec3(7.0, 0.0, -30.0), 3.6),
+        (kit.vec3(25.0, 0.0, -14.0), 2.8), (kit.vec3(31.0, 0.0, -33.0), 2.7), (kit.vec3(-14.0, 0.0, 23.0), 2.8), (kit.vec3(21.0, 0.0, 26.0), 3.0),
+    ]
+}
+/// Where boats come from, and the rock that each is heading for.
+const PLACES: u32 = 6
+fn place(k: u32) -> (kit.Vec3, u64) {
+    match k {
+        0 => (kit.vec3(-53.0, 0.0, -10.0), 0)
+        1 => (kit.vec3(-41.0, 0.0, -47.0), 1)
+        2 => (kit.vec3(-6.0, 0.0, -56.0), 3)
+        3 => (kit.vec3(28.0, 0.0, -57.0), 5)
+        4 => (kit.vec3(51.0, 0.0, -34.0), 4)
+        _ => (kit.vec3(-43.0, 0.0, 33.0), 6)
+    }
+}
+
+fn Night.new(seed: u64) -> Night { Night { seed, boats: [] } }
+fn Night.pool(n: Night) -> kit.Vec3 { kit.way_of(n.turn, 0.0).times(n.reach) }
+fn Night.afloat(n: Night) -> u32 {
+    let c: u32 = 0
+    for b in n.boats { if b.fate == .Sailing { c += 1 } }
+    c
+}
+/// Whether every boat out there is well on its way home, so that another one may come.
+fn Night.has_room(n: Night) -> bool {
+    for b in n.boats { if b.fate == .Sailing && far_home(b.at) > NEARLY { return false } }
+    true
+}
+/// Whether something of this half width stands on the cliff or on a rock.
+fn strikes(at: kit.Vec3, half: f32) -> bool {
+    if at.length() < CLIFF + half { return true }
+    for (middle, wide) in rocks() { if at.far_from(middle) < wide + half { return true } }
+    false
+}
+
+fn Night.send(mut n: Night, from: u32) {
+    let (at, rock) = place(from)
+    let way = kit.yaw_of(rocks()[rock].0.minus(at))
+    n.boats.push(Boat { at, way, was: at, was_way: way, born: n.ticks, kind: n.sent })
+    n.sent += 1
+    n.last = from
+}
+
+/// One step. `side`: 1 turns the lamp to the left, -1 to the right. `far`: the beam is narrow.
+fn Night.step(mut n: Night, side: f32, far: bool) {
+    n.ticks += 1
+    n.was_turn = n.turn
+    n.was_reach = n.reach
+    n.spin += (side * 1.5 - n.spin).clamp(-0.16, 0.16)
+    n.turn += n.spin * kit.STEP
+    n.reach = (n.reach + (if far { 20.0f32 } else { -20.0f32 }) * kit.STEP).clamp(NEAR_POOL, FAR_POOL)
+    let afloat = n.afloat()
+    let most: u32 = if n.sent < ALONE { 1 } else { 2 }
+    if afloat < most && n.home + afloat < NEED && n.ticks >= n.next && n.has_room() {
+        let r = kit.dice(n.seed, "boat ${n.sent}")
+        let from = r.range_i32(0, PLACES.to_i32()).to_u32() % PLACES
+        // never twice from the same place, or two would sail in one another
+        if from == n.last { from = (from + 1) % PLACES }
+        n.send(from)
+        n.next = n.ticks + 240
+    }
+    let pool = n.pool()
+    let (now, home, lost) = (n.ticks, n.home, n.lost)
+    for b in mut n.boats {
+        b.was = b.at
+        b.was_way = b.way
+        match b.fate {
+            .Sailing => {
+                b.sail(pool)
+                if b.at.far_from(HARBOUR) < MOUTH {
+                    b.fate = .Home
+                    b.since = now
+                    b.kind = home
+                    home += 1
+                } else if strikes(b.at, HULL) {
+                    b.fate = .Sunk
+                    b.since = now
+                    lost += 1
+                }
+            }
+            .Home => b.moor()
+            .Sunk => {}
+        }
+    }
+    if home + lost > n.home + n.lost { n.next = std.num.max(n.next, now + 70) }
+    n.home = home
+    n.lost = lost
+}
+
+fn Boat.sail(mut b: Boat, pool: kit.Vec3) {
+    let to = pool.minus(b.at)
+    let far = to.length()
+    b.led = far < SEES
+    let wish = CALM
+    if b.led {
+        // it slows down in the middle of the light and waits there
+        wish = (far * 1.3).clamp(0.4, 5.4)
+        if far > 1.0 { b.way = kit.turn_towards(b.way, kit.yaw_of(to), 1.7 * kit.STEP) }
+    } else if b.at.length() > BAY {
+        b.way = kit.turn_towards(b.way, kit.yaw_of(b.at.times(-1.0)), 0.9 * kit.STEP)
+    }
+    b.speed += (wish - b.speed).clamp(-0.08, 0.08)
+    b.at = b.at.plus(kit.way_of(b.way, 0.0).times(b.speed * kit.STEP))
+}
+/// The boats that are home lie side by side at the quay.
+fn berth(k: u32) -> kit.Vec3 { kit.vec3(44.6, 0.0, -3.0 + k.to_f32() * 3.5) }
+fn Boat.moor(mut b: Boat) {
+    let to = berth(b.kind).minus(b.at)
+    b.at = b.at.towards(berth(b.kind), 2.6 * kit.STEP)
+    b.way = kit.turn_towards(b.way, if to.length() > 1.5 { kit.yaw_of(to) } else { -std.f32.HALF_PI }, 1.2 * kit.STEP)
+}
+
+/// Seconds until this boat strikes something if nobody leads it. 9: nothing near.
+fn Boat.danger(b: Boat) -> f32 {
+    for k in 1..32u32 {
+        let t = k.to_f32() * 0.25
+        if strikes(b.at.plus(kit.way_of(b.way, 0.0).times(CALM * t)), HULL + 0.4) { return t }
+    }
+    9.0
+}
+/// About how far it is from here to the harbour, round the cliff.
+fn far_home(at: kit.Vec3) -> f32 {
+    let to = HARBOUR.minus(at)
+    let k = (-at.dot(to) / to.dot(to).max(0.01)).clamp(0.0, 1.0)
+    if at.plus(to.times(k)).length() > CLIFF + 6.0 { return to.length() }
+    let round = kit.turn_between(kit.yaw_of(at), kit.yaw_of(HARBOUR)).abs()
+    round * 19.0 + (at.length() - 19.0).abs() + HARBOUR.length() - 19.0
+}
+/// Where the light should be to bring this boat home.
+fn lead(b: Boat) -> kit.Vec3 {
+    let best = b.at
+    let least: f32 = 1.0e9
+    for k in 0..32u32 {
+        let way = kit.way_of(k.to_f32() * std.f32.TAU / 32.0, 0.0)
+        let free = true
+        for m in 1..=5u32 { if strikes(b.at.plus(way.times(m.to_f32() * 2.0)), HULL + 1.1) { free = false } }
+        if !free { continue }
+        let turn = kit.turn_between(b.way, kit.yaw_of(way)).abs()
+        let cost = far_home(b.at.plus(way.times(8.0))) + turn * 1.2
+        if cost < least { least = cost ; best = b.at.plus(way.times(7.5)) }
+    }
+    best
+}
+/// A simple keeper: looks after the boat that is nearest to its end, else after the one nearest to the harbour.
+fn keeper(n: Night) -> (f32, bool) {
+    let to = kit.Vec3 {}
+    let least: f32 = 1.0e9
+    for b in n.boats {
+        if b.fate != .Sailing { continue }
+        let danger = b.danger()
+        let cost = if danger < 5.0 { danger } else { 10.0 + far_home(b.at) }
+        if cost < least { least = cost ; to = lead(b) }
+    }
+    if least > 1.0e8 { return (0.0, false) }
+    let off = kit.turn_between(n.turn + n.spin * 0.12, kit.yaw_of(to))
+    (if off > 0.04 { 1.0 } else if off < -0.04 { -1.0 } else { 0.0 }, n.reach < to.length())
+}

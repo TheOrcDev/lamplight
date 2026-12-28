@@ -1,0 +1,18 @@
+# R begins a new night in the middle of one, and after a loss.
+seed 7
+tap begin
+hold right 100
+wait 10s
+expect sent >= 1
+tap again
+expect state = playing
+expect sent = 0
+expect lost = 0
+hold right 100
+until state = lost within 180s
+wait 2s
+expect state = lost
+tap again
+expect state = playing
+expect lost = 0
+expect home = 0

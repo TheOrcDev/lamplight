@@ -1,0 +1,59 @@
+namespace game
+
+/// A night of two boats from these places, the second as early as the rules let it come, played by the simple keeper.
+/// Boats home, boats lost.
+priv fn kept(first: u32, second: u32) -> (u32, u32) {
+    let n = Night.new(1)
+    n.send(first)
+    for _ in 0..7200u32 {
+        let (side, far) = keeper(n)
+        n.step(side, far)
+        if n.sent == 1 && n.has_room() { n.send(second) }
+        if n.sent == 2 && n.afloat() == 0 { break }
+        // only these two
+        n.next = n.ticks + 100
+    }
+    (n.home, n.lost)
+}
+
+test "every two places from which boats can come together can be won without a loss" {
+    for a in 0..PLACES { for b in 0..PLACES {
+        if a == b { continue }
+        let (home, lost) = kept(a, b)
+        assert home == 2 && lost == 0
+    } }
+}
+
+test "whole nights with many seeds are won" {
+    for seed in 0..6u64 {
+        let r = kit.run<Play>(seed, 0)
+        for _ in 0..14400u32 {
+            r.step(r.game.auto() ?? (kit.Moves {}))
+            if r.game.state == .Won || r.game.state == .Lost { break }
+        }
+        assert r.game.state == .Won
+    }
+}
+
+test "without a keeper every boat breaks" {
+    for k in 0..PLACES {
+        let n = Night.new(1)
+        // the lamp shines where no boat comes from
+        n.turn = -2.5
+        n.send(k)
+        for _ in 0..1800u32 { n.step(0.0, false) ; n.next = n.ticks + 100 }
+        assert n.lost == 1 && n.home == 0
+    }
+}
+
+test "R is a new night at any time, and the title waits" {
+    let r = kit.run<Play>(7, 0)
+    for _ in 0..200u32 { r.step(kit.Moves {}) }
+    assert r.game.state == .Menu
+    r.step(kit.Moves { held: kit.holding([LEFT]) })
+    assert r.game.state == .Playing
+    for _ in 0..300u32 { r.step(kit.Moves {}) }
+    assert r.game.night.sent == 1
+    r.step(kit.Moves { held: kit.holding([AGAIN]) })
+    assert r.game.state == .Playing && r.game.night.sent == 0 && r.game.night.ticks == 0
+}

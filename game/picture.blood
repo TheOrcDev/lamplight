@@ -1,0 +1,211 @@
+/// What one sees: a moonlit bay, the tower with its beam, boats, rocks, and the village that waits for them.
+namespace game
+
+const WARM: u32 = 0xFFC070
+/// How high the top of the cliff is.
+const TOP: f32 = 6.0
+
+fn scene(mut p: kit.Picture, g: Play) {
+    let n = g.night
+    p.time = g.clock.to_f32() * kit.STEP
+    let t = p.time
+    // the bay from the south, high enough to judge every way
+    let play = kit.camera(kit.vec3(7.0, 43.0, 67.0), kit.vec3(7.0, 0.0, -3.0), 54.0)
+    let title = kit.camera_beside(kit.vec3(-20.0, 7.0, 44.0), kit.vec3(0.0, 11.5, 0.0), 44.0, 0.45)
+    let since = (g.clock - g.began).to_f32() * kit.STEP
+    let after = (g.clock - g.ended).to_f32() * kit.STEP
+    p.camera = match g.state {
+        .Menu => title
+        .Playing => title.mix(play, glide(since / 1.6))
+        .Won => play.mix(kit.camera_beside(kit.vec3(20.0, 9.0, 34.0), kit.vec3(49.0, 2.0, 4.0), 46.0, 0.42), glide((after - 1.0) / 2.6))
+        .Lost => play.mix(title, glide((after - 1.4) / 2.6))
+    }
+    // the moon stands so high that its glitter lies below the picture and hides no boat
+    p.sun = kit.vec3(-0.42, 0.84, -0.34)
+    p.sun_color = kit.rgb(0x7F9BD6)
+    p.sky = kit.rgb(0x070D24)
+    p.horizon = kit.rgb(0x3E5070)
+    p.shade = 0.34
+    p.stars = 0.4
+    p.clouds = 0.0
+    p.haze = 230.0
+    p.exposure = 1.25
+    p.sea = .Some(kit.Sea { level: 0.0, color: kit.rgb(0x0C2C4A), waves: 0.38, clear: 1.2 })
+
+    p.add(kit.Thing { shape: .Own(HILLS), at: kit.Vec3 {}, color: kit.rgb(0x33475A), rough: 0.95 })
+    trees(mut p)
+    lighthouse(mut p)
+    let all = rocks()
+    for k in 0..all.len() {
+        let (at, wide) = all[k]
+        p.add(kit.Thing { shape: .Own(ROCK + k.to_u32() % 3), at, size: kit.vec3(wide, wide * (1.05 + 0.3 * (k % 4).to_f32()), wide), turn: kit.turn_about(kit.UP, k.to_f32() * 1.9), color: kit.rgb(0x3C4452), rough: 0.7, stuff: .Stone })
+        foam(mut p, g.seed + k, at, wide)
+    }
+    foam(mut p, g.seed + 50, kit.Vec3 {}, CLIFF)
+    village(mut p, g)
+
+    let turn = if g.state == .Menu { -2.2 + 0.35 * (t * 0.4).sin() } else { n.was_turn + (n.turn - n.was_turn) * p.between }
+    let reach = if g.state == .Menu { 26.0 } else { n.was_reach + (n.reach - n.was_reach) * p.between }
+    beam(mut p, turn, reach)
+    if g.state != .Menu { for k in 0..n.boats.len() { boat(mut p, g, n.boats[k], k) } }
+    fog(mut p)
+    p.motes(g.seed, "mist", kit.vec3(0.0, 4.0, 0.0), kit.vec3(110.0, 8.0, 90.0), 120, kit.rgb(0x9FB4DC), 0.5)
+}
+fn glide(k: f32) -> f32 {
+    let x = k.clamp(0.0, 1.0)
+    x * x * (3.0 - 2.0 * x)
+}
+
+fn lighthouse(mut p: kit.Picture) {
+    p.add(kit.Thing { shape: .Own(CLIFFS), at: kit.Vec3 {}, size: kit.vec3(CLIFF, TOP, CLIFF), color: kit.rgb(0x4A505C), rough: 0.85, stuff: .Stone })
+    let at = kit.vec3(0.0, TOP, 0.0)
+    p.add(kit.Thing { shape: .Own(TOWER), at, color: kit.rgb(0xDAD6CC), rough: 0.7 })
+    p.add(kit.Thing { shape: .Own(BANDS), at, color: kit.rgb(0xA8302A), rough: 0.6 })
+    p.add(kit.Thing { shape: .Own(IRON), at, color: kit.rgb(0x23272F), rough: 0.45, metal: 0.6 })
+    p.add(kit.Thing { shape: .Own(DOME), at, color: kit.rgb(0x8E2A26), rough: 0.4 })
+    p.add(kit.Thing { shape: .Own(GLASS), at, color: kit.rgb(0xFFD79A), glow: 3.2, casts: false })
+    p.add(kit.Thing { shape: .Own(DOOR), at, color: kit.rgb(0xFFB45C), glow: 1.3 })
+    p.lamp(at.plus(kit.vec3(0.0, 2.6, 5.4)), kit.rgb(WARM), 11.0, 1.2)
+}
+
+/// The light on its way, and where it lies on the water.
+fn beam(mut p: kit.Picture, turn: f32, reach: f32) {
+    let from = kit.vec3(0.0, TOP + LAMP, 0.0)
+    let way = kit.way_of(turn, 0.0)
+    let pool = way.times(reach)
+    let k = (reach - NEAR_POOL) / (FAR_POOL - NEAR_POOL)
+    let wide = 13.0 - 3.0 * k
+    let warm = kit.rgb(0xFFD08A)
+    for i in 0..64u32 {
+        let s = (i.to_f32() + 0.5) / 64.0
+        let at = from.mix(pool, s)
+        p.sprite(kit.Sprite { at, tail: at, size: 1.6 + wide * s * 0.8, color: warm, bright: 0.11 * (1.15 - s * 0.75) })
+    }
+    // the pool: soft dots that lie on the water as seeds lie in a sunflower, so that no rings are to be seen
+    for i in 0..90u32 {
+        let far = ((i.to_f32() + 0.5) / 90.0).sqrt()
+        let at = pool.plus(out(i.to_f32() * 2.39996).times(far * wide * 0.5)).plus(kit.UP.times(0.9))
+        p.sprite(kit.Sprite { at, tail: at, size: 5.6, color: warm, bright: 0.075 * (1.2 - far * 0.7) })
+    }
+    p.lamp(pool.plus(kit.UP.times(5.0)), warm, 26.0, 6.0)
+    p.lamp(from.plus(way.times(2.5)), warm, 10.0, 2.0)
+}
+
+/// Banks of fog that drift slowly over the water, low and thin, so that every lantern still shows through.
+fn fog(mut p: kit.Picture) {
+    let r = kit.dice(9, "fog")
+    for _ in 0..70u32 {
+        let (x, z, size, pace, kind) = (r.range_f32(-62.0, 44.0), r.range_f32(-58.0, 40.0), r.range_f32(11.0, 20.0), r.range_f32(0.5, 1.3), r.unit_f32())
+        // over the bay from west to east, and thin at both ends, where a bank begins and goes
+        let way = (x + 62.0 + p.time * pace) % 106.0
+        let thin = (way / 14.0).min((106.0 - way) / 14.0).clamp(0.0, 1.0)
+        let at = kit.vec3(way - 62.0, 1.6, z)
+        p.sprite(kit.Sprite { look: .Smoke, at, tail: at, size, color: kit.rgb(0x9DB0CE), bright: 0.95, fade: 0.36 * thin, kind })
+    }
+}
+
+fn foam(mut p: kit.Picture, seed: u64, at: kit.Vec3, wide: f32) {
+    let r = kit.dice(seed, "foam")
+    let count = 14 + (wide * 5.0).to_u32()
+    for k in 0..count {
+        let a = k.to_f32() * std.f32.TAU / count.to_f32() + r.range_f32(-0.1, 0.1)
+        let phase = r.range_f32(0.0, std.f32.TAU)
+        let swell = 0.5 + 0.5 * (p.time * 1.3 + phase).sin()
+        let spot = at.plus(out(a).times(wide * 1.08 + 0.3 + swell * 0.5)).plus(kit.UP.times(0.12))
+        p.sprite(kit.Sprite { look: .Smoke, at: spot, tail: spot, size: 0.9 + swell * 0.7, color: kit.rgb(0xC9D8EE), bright: 0.8, fade: 0.55 * swell + 0.1, kind: r.unit_f32() })
+    }
+}
+
+fn paint(k: u32) -> u32 { match k % 4 { 0 => 0x2F6E8C, 1 => 0xA63D32, 2 => 0x3F7A56, _ => 0xC08A35 } }
+fn boat(mut p: kit.Picture, g: Play, b: Boat, k: u64) {
+    let at = b.was.mix(b.at, p.between)
+    let yaw = b.was_way + kit.turn_between(b.was_way, b.way) * p.between
+    let t = p.time + k.to_f32() * 1.7
+    // the night's own steps stand still after its end, the picture goes on
+    let extra = if g.state == .Playing { 0u32 } else { g.clock - g.ended }
+    let since = (g.night.ticks - b.since + extra).to_f32() * kit.STEP
+    let sunk = b.fate == .Sunk
+    let sink: f32 = if sunk { since * 1.1 } else { 0.0 }
+    let lean: f32 = if sunk { (since * 0.6).min(1.1) } else { 0.0 }
+    if sunk { wreck(mut p, g.seed + k, b.at, since) }
+    if sink > 7.0 { return }
+    let turn = kit.turn_about(kit.AHEAD, 0.07 * (t * 1.4).sin() + lean).then(kit.turn_about(kit.RIGHT, 0.04 * (t * 1.1).sin())).then(kit.turn_about(kit.UP, yaw))
+    let place = at.plus(kit.UP.times(0.12 * (t * 1.6).sin() - sink))
+    let big = kit.vec3(1.15, 1.15, 1.15)
+    p.add(kit.Thing { shape: .Own(HULLS), at: place, turn, size: big, color: kit.rgb(paint(k.to_u32())), rough: 0.5 })
+    p.add(kit.Thing { shape: .Own(WOOD), at: place, turn, size: big, color: kit.rgb(0x8A5E3A), rough: 0.7, stuff: .Wood })
+    p.add(kit.Thing { shape: .Own(STRIPE), at: place, turn, size: big, color: kit.rgb(0xF0E6D2), rough: 0.6 })
+    p.add(kit.Thing { shape: .Own(SAIL), at: place, turn, size: big, color: kit.rgb(0xF1E6CC), rough: 0.9, stuff: .Cloth, glow: if b.led { 0.22 } else { 0.05 } })
+    if sunk { return }
+    let lantern = place.plus(turn.apply(kit.vec3(0.0, 2.5, 3.0)))
+    p.add(kit.Thing { shape: .Ball, at: lantern, size: kit.vec3(0.48, 0.48, 0.48), color: kit.rgb(0xFFB04A), glow: 2.0, casts: false })
+    p.lamp(lantern.plus(kit.UP.times(0.4)), kit.rgb(WARM), 9.0, 1.1)
+    if b.fate == .Sailing {
+        // the wake
+        let back = kit.way_of(yaw, 0.0).times(-1.0)
+        for s in [-1.0f32, 1.0f32] {
+            for q in 0..9u32 {
+                let far = 2.6 + q.to_f32() * 0.9
+                let spot = at.plus(back.times(far)).plus(back.turned(1.5708).times(s * (0.5 + q.to_f32() * 0.22))).plus(kit.UP.times(0.1))
+                p.sprite(kit.Sprite { at: spot, tail: spot, size: 0.7 + q.to_f32() * 0.07, color: kit.rgb(0xC5D6EE), bright: 0.4 * b.speed / 5.0, fade: 1.0 - q.to_f32() / 9.0 })
+            }
+        }
+    }
+    if b.fate == .Home && since < 1.6 {
+        p.burst(g.seed + k, "home", at.plus(kit.UP.times(3.0)), since, kit.Burst { count: 40, color: kit.rgb(0xFFC860), speed: 9.0, life: 1.5, falls: 5.0, size: 0.13 })
+    }
+}
+fn wreck(mut p: kit.Picture, seed: u64, at: kit.Vec3, age: f32) {
+    p.burst(seed, "spray", at.plus(kit.UP.times(0.8)), age, kit.Burst { look: .Smoke, count: 26, color: kit.rgb(0xCFDCF0), speed: 7.0, life: 1.4, falls: 7.0, size: 0.8, bright: 1.0 })
+    let r = kit.dice(seed, "pieces")
+    let fade = (1.0 - (age - 6.0) / 3.0).clamp(0.0, 1.0)
+    if fade <= 0.0 { return }
+    for _ in 0..9u32 {
+        let (a, far, spin) = (r.range_f32(0.0, std.f32.TAU), r.range_f32(1.5, 4.5), r.range_f32(-2.0, 2.0))
+        let up = (3.0 * age - 4.9 * age * age).max(-0.05 + 0.08 * (p.time * 2.0 + a).sin())
+        let spot = at.plus(out(a).times(far * (1.0 - 1.0 / (1.0 + age * 2.0)) + 0.6)).plus(kit.UP.times(up))
+        p.add(kit.Thing { shape: .Own(PIECE), at: spot, turn: kit.turn_about(kit.UP, a + spin * age.min(1.5)), size: kit.vec3(fade, fade, fade), color: kit.rgb(0x8A5E3A), stuff: .Wood })
+    }
+}
+
+/// A house: where it stands, how wide and how high it is, how it is turned, and its colour.
+@derive(Copy)
+struct Home { x: f32, z: f32, wide: f32, high: f32, turn: f32, hue: u32 }
+fn homes() -> Vec<Home> {
+    [
+        Home { x: 55.6, z: -3.6, wide: 5.0, high: 3.6, turn: 0.06, hue: 0xC9B79A }, Home { x: 55.4, z: 3.4, wide: 4.6, high: 4.4, turn: -0.05, hue: 0xA9574A },
+        Home { x: 55.9, z: 10.0, wide: 5.0, high: 3.4, turn: 0.08, hue: 0xD8CDB4 }, Home { x: 55.5, z: 17.0, wide: 4.8, high: 4.0, turn: -0.04, hue: 0x6F8896 },
+        Home { x: 62.0, z: 0.0, wide: 5.0, high: 5.4, turn: 0.0, hue: 0x9A8F80 }, Home { x: 62.0, z: 8.0, wide: 5.0, high: 6.2, turn: 0.1, hue: 0xC7A06A }, Home { x: 62.0, z: 16.0, wide: 5.0, high: 5.2, turn: -0.1, hue: 0xB9B0A2 },
+    ]
+}
+fn village(mut p: kit.Picture, g: Play) {
+    p.add(kit.Thing { shape: .Own(PIER), at: kit.Vec3 {}, color: kit.rgb(0x7A5A3E), rough: 0.8, stuff: .Wood })
+    p.box(kit.vec3(58.0, 0.2, 7.6), kit.vec3(13.0, 2.6, 31.0), kit.rgb(0x59606C))
+    p.of(.Stone)
+    let slate = true
+    for h in homes() {
+        let (at, size, t) = (kit.vec3(h.x, 1.5, h.z), kit.vec3(h.wide, h.high * 0.8, h.wide * 1.05), kit.turn_about(kit.UP, h.turn))
+        p.add(kit.Thing { shape: .Own(HOUSE), at, size, turn: t, color: kit.rgb(h.hue), rough: 0.85 })
+        p.add(kit.Thing { shape: .Own(ROOF), at, size, turn: t, color: kit.rgb(if slate { 0x3D4350 } else { 0x5A3430 }), rough: 0.8, stuff: .Tile })
+        p.add(kit.Thing { shape: .Own(PANES), at, size, turn: t, color: kit.rgb(0xFFB04E), glow: 1.5, casts: false })
+        slate = !slate
+    }
+    // lanterns along the quay, brighter for each boat that is home
+    let bright = 1.4 + 0.25 * g.night.home.to_f32()
+    for k in 0..4u32 {
+        let at = kit.vec3(47.8, 3.5, -4.0 + k.to_f32() * 8.4)
+        p.cylinder(at.minus(kit.UP.times(1.2)), 0.09, 2.4, kit.rgb(0x23272F))
+        p.add(kit.Thing { shape: .Ball, at, size: kit.vec3(0.68, 0.68, 0.68), color: kit.rgb(0xFFA840), glow: 2.0, casts: false })
+        p.lamp(at.plus(kit.vec3(-0.8, 0.4, 0.0)), kit.rgb(WARM), 14.0, bright)
+    }
+}
+fn trees(mut p: kit.Picture) {
+    let r = kit.dice(4, "trees")
+    for _ in 0..150u32 {
+        let (a, far, big, turn) = (r.range_f32(0.12, 3.3), r.range_f32(66.0, 100.0), r.range_f32(1.1, 2.4), r.range_f32(0.0, 6.0))
+        let at = out(a).times(far).plus(kit.UP.times(land(a, far) - 0.5))
+        let size = kit.vec3(big, big * 1.2, big)
+        p.add(kit.Thing { shape: .Own(PINE), at, size, turn: kit.turn_about(kit.UP, turn), color: kit.rgb(0x274238), rough: 0.95, casts: false })
+        p.add(kit.Thing { shape: .Own(TRUNK), at, size, color: kit.rgb(0x3A2E28), casts: false })
+    }
+}

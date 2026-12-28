@@ -1,0 +1,10 @@
+# The lamp is turned to the south-east, where no boat comes, and left there: boat after boat breaks on the rocks.
+seed 7
+tap begin
+expect state = playing
+hold right 100
+until state = lost within 180s
+expect lost = 2
+expect sound.break = 2
+expect sound.lose = 1
+wait 6s
