@@ -6,7 +6,7 @@ You turn the lamp of a lighthouse and lead boats through the fog, past the rocks
 
 **[Play it in your browser](https://lamplight-3f73bcce09.vercel.app)**
 
-Lamplight is a small 3D game made with [ORC BLOOD](https://github.com/TheOrcDev/orc-blood), an open-source game engine for coding agents ([orcblood.dev](https://www.orcblood.dev)). This is its whole source: take it apart, change it, or make another game out of it.
+Lamplight is a 3D game made with [ORC BLOOD](https://github.com/TheOrcDev/orc-blood), an open-source game engine for coding agents ([orcblood.dev](https://www.orcblood.dev)). This is its whole source: take it apart, change it, or make another game out of it.
 
 ## Keys
 | Key | What it does |
