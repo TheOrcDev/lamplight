@@ -1,4 +1,5 @@
 /// The words: a title, what counts while one plays, and the two ends.
+/// The page lets a player make the letters up to half as large again, without moving them: so every line has that room around it.
 namespace game
 
 const CREAM: u32 = 0xFFF3DC
@@ -13,11 +14,11 @@ fn words(mut w: kit.Words, g: Play) {
         w.text(.Left, 12.0, -22.0, 15.0, gold, "LAMPLIGHT")
         w.text(.Left, 12.0, -10.5, 4.3, cream, "Boats follow your light. Lead ${count(NEED)} home.")
         w.text(.Left, 12.0, -4.0, 4.3, cream, "${big(TOO_MANY)} on the rocks, and the night is lost.")
-        key(mut w, 12.0, 6.5, 6.5, "A")
-        key(mut w, 19.5, 6.5, 6.5, "D")
-        w.text(.Left, 29.0, 6.5, 4.6, cream, "Turn the lamp")
-        key(mut w, 12.0, 15.0, 14.0, "Space")
-        w.text(.Left, 29.0, 15.0, 4.6, cream, "Hold: the light goes far out")
+        key(mut w, 12.0, 6.5, 6.5, 0.6, "A")
+        key(mut w, 19.5, 6.5, 6.5, 0.6, "D")
+        w.text(.Left, 30.5, 6.5, 4.6, cream, "Turn the lamp")
+        key(mut w, 12.0, 15.0, 16.0, 2.45, "Space")
+        w.text(.Left, 30.5, 15.0, 4.6, cream, "Hold: the light goes far out")
         w.text(.Left, 12.0, 26.0, 5.2, gold, "Press any of these keys to begin")
         return
     }
@@ -32,23 +33,24 @@ fn words(mut w: kit.Words, g: Play) {
         w.text(.Left, 12.0, 12.0, 5.2, gold.faded(k), "R: another night")
         return
     }
-    w.box(.TopLeft, 3.0, 3.0, 19.0 + NEED.to_f32() * 4.0, 10.0, 2.0, navy.faded(0.66))
+    w.box(.TopLeft, 3.0, 3.0, 23.4 + NEED.to_f32() * 4.0, 10.0, 2.0, navy.faded(0.66))
     w.text(.TopLeft, 6.0, 5.4, 5.0, cream, "Home")
-    for k in 0..NEED { w.box(.TopLeft, 20.0 + k.to_f32() * 4.0, 6.4, 3.0, 3.0, 1.5, if k < n.home { gold } else { cream.faded(0.22) }) }
+    for k in 0..NEED { w.box(.TopLeft, 24.4 + k.to_f32() * 4.0, 6.4, 3.0, 3.0, 1.5, if k < n.home { gold } else { cream.faded(0.22) }) }
     w.box(.TopRight, 3.0, 3.0, 20.0 + TOO_MANY.to_f32() * 4.0, 10.0, 2.0, navy.faded(0.66))
     w.text(.TopRight, 7.0 + TOO_MANY.to_f32() * 4.0, 5.4, 5.0, cream, "Lost")
     for k in 0..TOO_MANY { w.box(.TopRight, 6.0 + (TOO_MANY - 1 - k).to_f32() * 4.0, 6.4, 3.0, 3.0, 1.5, if k < n.lost { kit.rgb(0xFF6A4A) } else { cream.faded(0.22) }) }
     if n.home == 0 && n.lost == 0 && n.ticks > 60 {
-        w.box(.Bottom, 0.0, 4.0, 126.0, 10.0, 2.0, navy.faded(0.66))
-        w.text(.Bottom, 0.0, 6.7, 4.6, cream, "Put the light just ahead of the boat and lead it to the lanterns.")
+        w.box(.Bottom, 0.0, 6.4, 126.0, 10.0, 2.0, navy.faded(0.66))
+        w.text(.Bottom, 0.0, 9.1, 4.6, cream, "Put the light just ahead of the boat and lead it to the lanterns.")
     }
 }
 /// Small numbers as words, so that the texts always say what the rules say.
 fn count(k: u32) -> str { match k { 1 => "one", 2 => "two", 3 => "three", 4 => "four", 5 => "five", 6 => "six", 7 => "seven", 8 => "eight", 9 => "nine", _ => "all" } }
 fn big(k: u32) -> str { match k { 1 => "One", 2 => "Two", 3 => "Three", 4 => "Four", 5 => "Five", 6 => "Six", 7 => "Seven", 8 => "Eight", 9 => "Nine", _ => "All" } }
-/// A key as it looks on the keyboard, `x` from the left edge.
-fn key(mut w: kit.Words, x: f32, y: f32, wide: f32, name: str) {
+/// A key as it looks on the keyboard, `x` from the left edge. `letters`: how wide its name is, in heights of a letter.
+/// The name stands a little to the left, in the middle for letters a quarter larger: so the largest still fit on the key.
+fn key(mut w: kit.Words, x: f32, y: f32, wide: f32, letters: f32, name: str) {
     w.box(.Left, x, y + 0.6, wide, 6.4, 1.2, kit.rgb(0x8C7A5C))
     w.box(.Left, x, y, wide, 6.0, 1.2, kit.rgb(0xF2E6CC))
-    w.text(.Left, x + wide * 0.5 - name.len().to_f32() * 1.15, y, 4.2, kit.rgb(NAVY), name)
+    w.text(.Left, x + wide * 0.5 - letters * 3.7 * 0.625, y, 3.7, kit.rgb(NAVY), name)
 }
